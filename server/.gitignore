@@ -1,0 +1,12 @@
+# Dependencies
+node_modules/
+
+# Environment variables (contains local/private configuration)
+.env
+
+# Logs & OS files
+*.log
+.DS_Store
+
+# Uploaded user files
+uploads/
